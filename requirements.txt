@@ -1,0 +1,2 @@
+# Testing and development dependencies
+pytest>=7.0.0

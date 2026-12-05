@@ -1,0 +1,14 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.vscode
+tests/
+Dockerfile*
+.dockerignore
+README.md
+LICENSE
+start.*
